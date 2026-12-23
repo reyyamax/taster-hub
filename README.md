@@ -38,16 +38,20 @@
 
 ## 📸 Screenshots
 
-> Put your screenshots inside the `screenshots/` folder and match the filenames below.
+### Landing / Index Page
+![Index Page](screenshots/indexpage.png)
 
-### Home & Menu
-![screenshots/Home Page.png]
+### Home & Menu Page
+![Home Page](screenshots/Home%20Page.png)
 
-### Product Details / Cart & Checkout
-![Cart & Checkout](screenshots/cart.png)
+### Login Page
+![Login Page](screenshots/Login%20Page.png)
+
+### Signup Page
+![Signup Page](screenshots/Signup%20Page.png)
 
 ### Admin Dashboard
-![Admin Dashboard](screenshots/admin.png)
+![Admin Dashboard](screenshots/Admin%20Page%20-%20Copy.png)
 
 ---
 
